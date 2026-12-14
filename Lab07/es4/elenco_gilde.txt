@@ -1,0 +1,9 @@
+Aragorn: esploratori scassinatori guerrieri
+Boromir: guerrieri
+Eomer: guerrieri
+Frodo: scassinatori
+Gimli: guerrieri
+Legolas: esploratori
+Merry: esploratori scassinatori
+Pipino: scassinatori
+Sam: esploratori scassinatori

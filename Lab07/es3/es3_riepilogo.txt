@@ -1,0 +1,4 @@
+Aragorn: 36 monete
+Legolas: 28 monete
+Gimli: 24 monete
+Boromir: 24 monete
